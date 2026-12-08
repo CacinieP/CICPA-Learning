@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17382e">
+  <title>注会备考 · 2027 模拟练习</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <aside class="sidebar">
+    <button class="brand" type="button" data-action="home">
+      <span class="brand-mark" aria-hidden="true">注</span>
+      <span><strong>注会备考</strong><small>2027 · CICPA</small></span>
+    </button>
+    <nav aria-label="主要导航">
+      <button type="button" data-action="home" aria-current="page"><span aria-hidden="true">▤</span>练习首页</button>
+      <button type="button" data-action="wrong"><span aria-hidden="true">◇</span>错题本<i id="wrong-badge" hidden></i></button>
+      <button type="button" data-action="history"><span aria-hidden="true">◷</span>练习记录</button>
+      <button type="button" data-action="materials"><span aria-hidden="true">▱</span>学习资料</button>
+    </nav>
+    <div class="sidebar-footer"><span class="local-dot"></span>记录保存在此浏览器</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span id="section-title">练习首页</span>
+      <span class="cycle">2027 专业阶段</span>
+    </header>
+    <p id="storage-warning" class="warning" role="alert" hidden>浏览器无法写入练习记录。本次可以继续答题，刷新可能会丢失本次记录。</p>
+    <main id="main" tabindex="-1">
+      <p role="status">正在读取题库…</p>
+      <noscript><p>启用 JavaScript 后即可作答。</p></noscript>
+    </main>
+  </div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-detail"></p>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel" class="button secondary" autofocus>取消</button>
+        <button type="submit" value="confirm" class="button primary" id="confirm-button"></button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

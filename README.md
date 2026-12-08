@@ -6,6 +6,10 @@ An open-source study index for the 2027 Certified Public Accountant National Uni
 >
 > **2026 cycle archived**: the 2026 exam (August 29–30, 2026) has concluded. All 2026 notes and syllabi are frozen under `2026-*` folders; the top-level subject folders now track the **2027 cycle**.
 
+## Practice and Study Plan
+
+Use the [2027 study guide](docs/2027/README.md) to pick subjects and add materials, or run the [local practice app](practice/README.md) for timed sessions, answer review, and six-subject drills.
+
 ## 2027 Examination — Key Time Points (Pending Announcement)
 
 As of November 9, 2026, CICPA has **not yet announced** the 2027 registration and exam schedule. By convention, the times announcement is published around December of the preceding year, and the registration guide (报名简章) plus exam syllabi (考试大纲) around March 2027.
@@ -207,6 +211,10 @@ If you believe content in this repository infringes on your rights, please open 
 > 本仓库是个人学习整理项目，不是中注协官方资料。考试时间、题型分值和报名规则如有变化，以中注协正式公告为准。
 >
 > **2026 周期已归档**：2026 年考试（8 月 29—30 日）已结束。全部 2026 笔记与大纲冻结于 `2026-*` 前缀目录；顶层科目目录转向 **2027 周期**。
+
+## 开始备考与练习
+
+[2027 备考手册](docs/2027/README.md)包含选科、复习节奏和资料登记方法。[原创专题复习](docs/2027/专题复习.md)提供跨科案例。[模拟练习程序](practice/README.md)支持六科组卷、限时交卷、逐题解析和错题重练。
 
 ## 2027 年考试 — 关键时间节点（待公布）
 
