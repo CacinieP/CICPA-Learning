@@ -10,7 +10,9 @@
 
 ## 2027 备考周期（进行中）
 
-**当前阶段**：2027 年考试时间公告与考试大纲尚未发布（预计 2026 年 12 月 / 2027 年 3 月）。先以 2026 归档笔记为基础复习；大纲发布后逐章复核——考点未变则沿用归档笔记，有变则在 `CICPA-*`（2027）目录新建章节。
+**2026-12-29 更新**　[2027 年考试时间已公布](https://www.cicpa.org.cn/xxfb/tzgg/202612/t20261203_66207.html)，报名改在 5 月，补报名和交费在 6 月。见[完整日程](README.md#2027-年考试安排)与[经验贴](经验贴/)。
+
+2027 年大纲发布前先用归档复习。大纲发布后逐章复核，考点未变则沿用归档笔记，有变则在 `CICPA-*` 目录新建章节。
 
 | 科目 | 章（2026 归档） | 备注 | 2027 复核 |
 |------|-----------------|------|-----------|
@@ -78,21 +80,21 @@
 | | [10-企业国有资产法律制度](2026-CICPA-Law/10-企业国有资产法律制度/) | | 🔲 |
 | | [11-反垄断法律制度](2026-CICPA-Law/11-反垄断法律制度/) | | 🔲 |
 | | [12-涉外经济法律制度](2026-CICPA-Law/12-涉外经济法律制度/) | | 🔲 |
-| **财务成本管理** | [01-财务管理基础](2026-CICPA-Financial Management/01-财务管理基础/) | | 🔲 |
-| | [02-长期投资决策](2026-CICPA-Financial Management/02-长期投资决策/) | | 🔲 |
-| | [03-长期筹资决策](2026-CICPA-Financial Management/03-长期筹资决策/) | | 🔲 |
-| | [04-营运资本管理](2026-CICPA-Financial Management/04-营运资本管理/) | | 🔲 |
-| | [05-成本管理会计基础](2026-CICPA-Financial Management/05-成本管理会计基础/) | | 🔲 |
-| | [06-成本计算](2026-CICPA-Financial Management/06-成本计算/) | | 🔲 |
-| | [07-管理会计](2026-CICPA-Financial Management/07-管理会计/) | | 🔲 |
-| **公司战略与风险管理** | [01-战略与战略管理概述](2026-CICPA-Corporate Strategy/01-战略与战略管理概述/) | | 🔲 |
-| | [02-战略分析](2026-CICPA-Corporate Strategy/02-战略分析/) | | 🔲 |
-| | [03-战略选择](2026-CICPA-Corporate Strategy/03-战略选择/) | | 🔲 |
-| | [04-战略实施](2026-CICPA-Corporate Strategy/04-战略实施/) | | 🔲 |
-| | [05-公司治理](2026-CICPA-Corporate Strategy/05-公司治理/) | ⚠ advanced 空占位 | 🔲 |
-| | [06-风险与风险管理概述](2026-CICPA-Corporate Strategy/06-风险与风险管理概述/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
-| | [07-风险管理的流程体系与方法](2026-CICPA-Corporate Strategy/07-风险管理的流程体系与方法/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
-| | [08-企业面对的主要风险及其应对](2026-CICPA-Corporate Strategy/08-企业面对的主要风险及其应对/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
-| **准则专题** | [CAS-Revisions（4 篇）](2026-CAS-Revisions/) | CAS30 列报新规（财会〔2026〕11号）大概率纳入 2027 大纲 | 🔲 |
+| **财务成本管理** | [01-财务管理基础](2026-CICPA-Financial%20Management/01-财务管理基础/) | | 🔲 |
+| | [02-长期投资决策](2026-CICPA-Financial%20Management/02-长期投资决策/) | | 🔲 |
+| | [03-长期筹资决策](2026-CICPA-Financial%20Management/03-长期筹资决策/) | | 🔲 |
+| | [04-营运资本管理](2026-CICPA-Financial%20Management/04-营运资本管理/) | | 🔲 |
+| | [05-成本管理会计基础](2026-CICPA-Financial%20Management/05-成本管理会计基础/) | | 🔲 |
+| | [06-成本计算](2026-CICPA-Financial%20Management/06-成本计算/) | | 🔲 |
+| | [07-管理会计](2026-CICPA-Financial%20Management/07-管理会计/) | | 🔲 |
+| **公司战略与风险管理** | [01-战略与战略管理概述](2026-CICPA-Corporate%20Strategy/01-战略与战略管理概述/) | | 🔲 |
+| | [02-战略分析](2026-CICPA-Corporate%20Strategy/02-战略分析/) | | 🔲 |
+| | [03-战略选择](2026-CICPA-Corporate%20Strategy/03-战略选择/) | | 🔲 |
+| | [04-战略实施](2026-CICPA-Corporate%20Strategy/04-战略实施/) | | 🔲 |
+| | [05-公司治理](2026-CICPA-Corporate%20Strategy/05-公司治理/) | ⚠ advanced 空占位 | 🔲 |
+| | [06-风险与风险管理概述](2026-CICPA-Corporate%20Strategy/06-风险与风险管理概述/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
+| | [07-风险管理的流程体系与方法](2026-CICPA-Corporate%20Strategy/07-风险管理的流程体系与方法/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
+| | [08-企业面对的主要风险及其应对](2026-CICPA-Corporate%20Strategy/08-企业面对的主要风险及其应对/) | ⚠ intermediate 空占位、advanced 空占位 | 🔲 |
+| **准则专题** | [CAS-Revisions（4 篇）](2026-CAS-Revisions/) | CAS30 列报新规（财会〔2026〕11号）待对照 2027 大纲 | 🔲 |
 
 > 🔲 = 待复核 / 待更新　|　✅ = 已按 2027 年大纲复核
